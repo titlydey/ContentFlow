@@ -23,46 +23,6 @@ ContentFlow is a portfolio-ready web content management dashboard built with Rea
 - Lucide React icons
 - Browser LocalStorage
 
-## Run in VS Code
-
-1. Open the `contentflow` folder in VS Code.
-2. Open the terminal.
-3. Run:
-
-```bash
-npm install
-npm run dev
-```
-
-4. Open the local URL shown by Vite, usually `http://localhost:5173`.
-
-## Build for Production
-
-```bash
-npm run build
-```
-
-## GitHub Upload
-
-```bash
-git init
-git add .
-git commit -m "Build ContentFlow CMS portfolio project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/contentflow-cms.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
-## Resume Description
-
-**ContentFlow - Web Content Management Platform | React.js, JavaScript, HTML5, CSS, Vite**
-
-- Developed a responsive web content management dashboard for creating, editing, previewing, publishing and deleting website content.
-- Built reusable React components and dynamic forms with Draft, Published and Scheduled workflow states.
-- Implemented search, filtering, client-side validation and LocalStorage persistence for reliable content management.
-- Designed responsive layouts for desktop, tablet and mobile and focused on usability, maintainability and quality.
 
 ## Suggested Next Upgrade
 
